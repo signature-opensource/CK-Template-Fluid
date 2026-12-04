@@ -8,8 +8,8 @@
 
     <ItemGroup>
         <PackageReference Include="Fluid.Core" Version="2.40.0" />
-        <PackageReference Include="CK.StObj.Model" Version="37.0.0-0.ucc.0.ci.145" />
-        <PackageReference Include="CK.Globalization" Version="8.0.0-0.uc.5" />
+        <PackageReference Include="CK.StObj.Model" Version="37.0.0-0.ucc.0.ci.146" />
+        <PackageReference Include="CK.Globalization" Version="8.0.0-0.ucc.0.ci.6" />
     </ItemGroup>
 
 </Project>
