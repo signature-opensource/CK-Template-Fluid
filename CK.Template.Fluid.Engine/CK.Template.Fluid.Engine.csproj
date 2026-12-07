@@ -7,7 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="CK.StObj.Engine" Version="37.0.0-0.uc-linux.0.ci.145" />
+        <PackageReference Include="CK.StObj.Engine" Version="37.0.0-0.uc-linux.0.ci.152" />
     </ItemGroup>
 
     <ItemGroup>
